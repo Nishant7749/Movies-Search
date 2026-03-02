@@ -1,0 +1,66 @@
+body {
+    background: palegoldenrod;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container {
+    font-size: 20px;
+
+}
+
+.heading {
+    text-decoration: underline white;
+}
+
+#searchInput {
+   border: none;
+   padding: 8px;
+   box-shadow: 0 0 4px black;
+   width: 50%;
+
+}
+
+#searchBtn {
+    padding: 8px;
+    border: none;
+    box-shadow: 0 0 4px black;
+}
+#searchBtn:active {
+    box-shadow: 0 0 6px black;
+    border: 1px solid black;
+
+}
+
+.loading {
+    font-size: 24px;
+    margin: 20px;
+    text-align: center;
+    color: gold;
+}
+
+.error {
+    font-size: 24px;
+    margin: 20px;
+    text-align: center;
+    color: crimson;
+    
+}
+
+.result {
+    border: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    padding: 12px;
+
+}
+
+
+
+.movie-card {
+    box-shadow: 0 0 4px black;
+    padding: 12px;
+}
+.movie-card img {
+    width: 100%;
+}
